@@ -20,7 +20,7 @@
     "@ebalangay/constants": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "^5.6.3",
+    "typescript": "^7.0.2",
     "rimraf": "^6.0.1"
   }
 }
