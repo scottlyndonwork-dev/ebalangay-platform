@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/api-client" },
+    { "path": "packages/auth" },
+    { "path": "packages/config" },
+    { "path": "packages/constants" },
+    { "path": "packages/design-system" },
+    { "path": "packages/hooks" },
+    { "path": "packages/types" },
+    { "path": "packages/ui" },
+    { "path": "packages/utils" },
+    { "path": "packages/validation" }
+  ]
+}

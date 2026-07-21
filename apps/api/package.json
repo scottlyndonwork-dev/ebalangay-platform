@@ -1,0 +1,31 @@
+{
+  "name": "@ebalangay/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "NestJS backend — the Modular Monolith.",
+  "scripts": {
+    "dev": "nest start --watch",
+    "build": "nest build",
+    "lint": "eslint \"src/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .turbo node_modules"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.4.6",
+    "@nestjs/core": "^10.4.6",
+    "@nestjs/platform-express": "^10.4.6",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "@ebalangay/config": "workspace:*",
+    "@ebalangay/constants": "workspace:*",
+    "@ebalangay/types": "workspace:*",
+    "@ebalangay/utils": "workspace:*",
+    "@ebalangay/validation": "workspace:*"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.4.5",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "rimraf": "^6.0.1"
+  }
+}

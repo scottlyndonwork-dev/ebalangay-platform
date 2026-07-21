@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "eBalangay",
+    "slug": "ebalangay",
+    "scheme": "ebalangay",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"]
+  }
+}
