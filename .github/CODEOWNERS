@@ -1,0 +1,65 @@
+# CODEOWNERS
+#
+# Ownership model per docs/08-CONTRIBUTING.md § Code Ownership and § Repository Structure.
+# eBalangay is currently at the "Solo Founder" stage of docs/06-ROADMAP.md § Resource Planning,
+# so every path below is temporarily owned by @scottlyndonwork-dev as a placeholder. As the team
+# grows past that stage, reassign each line to the actual owning engineer/pod — do not leave a
+# stale single-owner placeholder once a real team exists; that is itself a governance defect.
+#
+# GitHub applies the LAST matching pattern, so more specific paths are listed after general ones.
+
+# Default owner for anything not matched below
+*                               @scottlyndonwork-dev
+
+# --- Applications ---
+# Frontend (apps/web): owned by the Frontend-focused contributor(s).
+/apps/web/                      @scottlyndonwork-dev
+
+# Mobile (apps/mobile): owned by the Mobile-focused contributor(s),
+# per docs/14-CODING-STANDARDS.md § React Native & Expo Standards.
+/apps/mobile/                   @scottlyndonwork-dev
+
+# Backend (apps/api): owned per Bounded Context once the team grows past Solo Founder;
+# collectively owned until then.
+/apps/api/                      @scottlyndonwork-dev
+
+# apps/future/*: roadmap markers only — no code lives here yet, same placeholder owner.
+/apps/future/                   @scottlyndonwork-dev
+
+# --- Shared Packages ---
+# Every packages/* change affects every consuming app — reviewed with that awareness
+# regardless of who the eventual per-package owner is.
+/packages/                      @scottlyndonwork-dev
+
+# Design System requires confirming Web and Mobile rendering both still satisfy
+# docs/12-DESIGN-SYSTEM.md.
+/packages/design-system/        @scottlyndonwork-dev
+/packages/ui/                   @scottlyndonwork-dev
+
+# Types/validation changes affect every Bounded Context (schema-adjacent).
+/packages/types/                @scottlyndonwork-dev
+/packages/validation/           @scottlyndonwork-dev
+
+# --- Documentation ---
+# Owned collectively; Core Architecture/Security/Database-affecting document changes
+# require the same sign-off tier as the equivalent ADR category in
+# docs/07-DECISIONS.md § Governance.
+/docs/                          @scottlyndonwork-dev
+/docs/02-ARCHITECTURE.md        @scottlyndonwork-dev
+/docs/03-DATABASE.md            @scottlyndonwork-dev
+/docs/09-SECURITY.md            @scottlyndonwork-dev
+/docs/07-DECISIONS.md           @scottlyndonwork-dev
+
+# --- Infrastructure ---
+# Owned by whoever holds DevOps/SRE responsibility at the current team stage.
+/infrastructure/                @scottlyndonwork-dev
+
+# --- Scripts & Tools ---
+# scripts/: any script touching Production data is reviewed under the same rigor
+# as application code, per docs/05-CLAUDE.md § Repository Navigation Rules.
+/scripts/                        @scottlyndonwork-dev
+/tools/                          @scottlyndonwork-dev
+
+# --- Governance files themselves ---
+/.github/                        @scottlyndonwork-dev
+/CODEOWNERS                      @scottlyndonwork-dev

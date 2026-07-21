@@ -1,0 +1,70 @@
+name: Bug Report
+description: Something is broken or behaving incorrectly.
+title: "[Bug]: "
+labels: ["bug", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Classify this per [11-TESTING.md § Bug Classification](../../docs/11-TESTING.md#bug-classification) as accurately as you can — Critical/High findings block the current release per [06-ROADMAP.md § Release Readiness](../../docs/06-ROADMAP.md#release-readiness).
+
+        **Do not use this template for security vulnerabilities.** Use "Security Report" instead, which routes through private disclosure per [08-CONTRIBUTING.md § Security Responsibilities](../../docs/08-CONTRIBUTING.md#security-responsibilities).
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead? Cite the Rule ID from 13-BUSINESS-RULES.md if this is a business-rule violation.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Per 11-TESTING.md § Bug Classification.
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Affected platform(s)
+      multiple: true
+      options:
+        - Web
+        - Mobile (iOS)
+        - Mobile (Android)
+        - API / Backend
+        - Not platform-specific
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Bounded Context / Module / Rule ID
+      placeholder: e.g. orders / ORD-004
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS, browser/app version, commit hash, etc.

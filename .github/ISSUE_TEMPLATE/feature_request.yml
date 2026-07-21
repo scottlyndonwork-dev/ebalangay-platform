@@ -1,0 +1,49 @@
+name: Feature Request
+description: Propose new product functionality.
+title: "[Feature]: "
+labels: ["enhancement", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Per [08-CONTRIBUTING.md § Issue Management](../../docs/08-CONTRIBUTING.md#issue-management), feature requests are evaluated against [01-PRODUCT.md § Feature Prioritization Framework](../../docs/01-PRODUCT.md#feature-prioritization-framework) (MoSCoW, then RICE) before being placed on [06-ROADMAP.md](../../docs/06-ROADMAP.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the MSME/merchant/customer problem — not the solution yet.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: moscow
+    attributes:
+      label: MoSCoW priority (your suggestion, not final)
+      options:
+        - Must Have
+        - Should Have
+        - Could Have
+        - Won't Have (this round)
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: Business rule impact
+      description: Does this require a new or modified rule in 13-BUSINESS-RULES.md? Name the affected Rule ID(s) if known.
+  - type: checkboxes
+    id: architecture
+    attributes:
+      label: Architecture impact
+      options:
+        - label: This feature appears implementable within the existing architecture (02-ARCHITECTURE.md), with no new ADR required
+        - label: This feature may require a new or amended ADR — see the Architecture Proposal template instead

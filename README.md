@@ -24,3 +24,14 @@ pnpm dev
 | `tools/` | Shared build, lint, and codegen tooling |
 
 See [`docs/14-CODING-STANDARDS.md`](docs/14-CODING-STANDARDS.md) § Repository Standards for the full, authoritative repository tree.
+
+## Contributing & Governance
+
+- Contribution workflow: [`docs/08-CONTRIBUTING.md`](docs/08-CONTRIBUTING.md)
+- Code ownership: [`.github/CODEOWNERS`](.github/CODEOWNERS)
+- Security policy / reporting a vulnerability: [`SECURITY.md`](SECURITY.md)
+- Architecture decisions: [`docs/07-DECISIONS.md`](docs/07-DECISIONS.md)
+
+## Status
+
+Pre-MVP, foundation stage. No business functionality is implemented yet — see [`docs/06-ROADMAP.md`](docs/06-ROADMAP.md) for the current phase.

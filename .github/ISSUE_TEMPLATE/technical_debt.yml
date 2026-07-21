@@ -1,0 +1,47 @@
+name: Technical Debt
+description: Record debt deliberately accepted, or debt discovered, that needs a tracked resolution condition.
+title: "[Tech Debt]: "
+labels: ["technical debt", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Per [08-CONTRIBUTING.md § Issue Management](../../docs/08-CONTRIBUTING.md#issue-management) and [14-CODING-STANDARDS.md § Refactoring Guidelines](../../docs/14-CODING-STANDARDS.md#refactoring-guidelines): technical debt is recorded explicitly with the reason it was accepted and the condition under which it should be resolved — never left as an unspoken "we'll get to it."
+  - type: textarea
+    id: description
+    attributes:
+      label: What is the debt?
+      description: Describe the shortcut, workaround, or known-suboptimal implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why was it accepted?
+      description: The constraint (time, unknown requirement, dependency not ready, etc.) that made this the right call at the time.
+    validations:
+      required: true
+  - type: textarea
+    id: condition
+    attributes:
+      label: Resolution condition
+      description: What has to be true (a Roadmap phase reached, a dependency shipped, a scale threshold hit) for this to be worth fixing?
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: File path(s), package, or Bounded Context affected
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk if left unresolved
+      options:
+        - Low — cosmetic or purely internal
+        - Medium — will slow future work in this area
+        - High — risks correctness, security, or scalability if it grows
+    validations:
+      required: true

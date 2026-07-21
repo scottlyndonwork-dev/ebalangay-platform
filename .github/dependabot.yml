@@ -1,0 +1,33 @@
+version: 2
+updates:
+  # JavaScript/TypeScript dependencies across the pnpm workspace (root + every
+  # apps/* and packages/* manifest) — per docs/09-SECURITY.md § Vulnerability
+  # Management, dependency findings are scanned continuously.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      # Batch routine minor/patch bumps into one PR instead of one-per-package,
+      # so CI/review load doesn't scale linearly with dependency count.
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+    commit-message:
+      prefix: "chore(deps)"
+    labels:
+      - "dependencies"
+      - "security"
+
+  # GitHub Actions workflow dependencies, once CI workflows exist
+  # (per 10-DEPLOYMENT.md § CI/CD Strategy — not yet created in this sprint).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore(ci)"
+    labels:
+      - "dependencies"

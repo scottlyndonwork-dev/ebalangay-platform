@@ -1,0 +1,68 @@
+# Label taxonomy for the eBalangay repository.
+#
+# This file is not consumed automatically by GitHub — gh CLI was unavailable
+# in the environment that authored this governance sprint, so labels must be
+# created manually (or via a tool such as `github-label-sync
+# -a <token> -r scottlyndonwork-dev/ebalangay-platform .github/labels.yml`)
+# once run from an environment with `gh`/npm access. See the governance
+# report for exact manual steps.
+
+- name: bug
+  color: "d73a4a"
+  description: Something is broken or behaving incorrectly.
+
+- name: enhancement
+  color: "a2eeef"
+  description: New functionality or an improvement to existing functionality.
+
+- name: documentation
+  color: "0075ca"
+  description: Affects the 00-VISION.md through 16-IMPLEMENTATION-PLAYBOOK.md document set.
+
+- name: security
+  color: "b60205"
+  description: Security-relevant. Never used on an issue disclosing an active vulnerability — those are reported privately per SECURITY.md.
+
+- name: performance
+  color: "fbca04"
+  description: Latency, throughput, resource usage, or scalability concern.
+
+- name: refactor
+  color: "c5def5"
+  description: Restructures existing code without changing external behavior.
+
+- name: technical debt
+  color: "e99695"
+  description: Deliberately accepted debt with a recorded reason and resolution condition, per 14-CODING-STANDARDS.md § Refactoring Guidelines.
+
+- name: sprint
+  color: "5319e7"
+  description: Tracked as part of the current sprint's scope.
+
+- name: blocked
+  color: "d93f0b"
+  description: Cannot proceed until a stated dependency, decision, or external factor resolves.
+
+- name: high priority
+  color: "e11d21"
+  description: Should be addressed ahead of normally-queued work.
+
+- name: low priority
+  color: "c2e0c6"
+  description: Not time-sensitive; addressed as capacity allows.
+
+- name: needs review
+  color: "d4c5f9"
+  description: Awaiting a maintainer or code-owner review/decision.
+
+- name: architecture
+  color: "1d76db"
+  description: Touches Core Architecture, a Bounded Context boundary, or an ADR-level decision — routed through 08-CONTRIBUTING.md § Architecture Change Process.
+
+- name: testing
+  color: "0e8a16"
+  description: Relates to test strategy, coverage, or QA per 11-TESTING.md.
+
+- name: dependencies
+  color: "006b75"
+  description: Dependency version changes, including Dependabot-authored PRs.

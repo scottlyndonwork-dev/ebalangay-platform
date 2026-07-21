@@ -1,0 +1,24 @@
+name: "⚠️ Security Report — Read Before Filing"
+description: Do not use this to report a real vulnerability — see instructions inside.
+title: "[DO NOT USE FOR REAL VULNERABILITIES] "
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Stop — do not file a real vulnerability here.
+
+        Per [08-CONTRIBUTING.md § Security Responsibilities](../../docs/08-CONTRIBUTING.md#security-responsibilities) and [09-SECURITY.md § Incident Response](../../docs/09-SECURITY.md#incident-response), a suspected vulnerability is reported **privately**, never as a public GitHub Issue — a public issue discloses the vulnerability to every potential attacker before it can be fixed.
+
+        **To report a real vulnerability, use GitHub's private vulnerability reporting instead:**
+        Go to the repository's **Security** tab → **Report a vulnerability**, or open:
+        `https://github.com/scottlyndonwork-dev/ebalangay-platform/security/advisories/new`
+
+        This form exists only so this issue type appears in the repository's issue template list per project governance; it intentionally provides no fields for vulnerability details, since none belong in a public issue.
+  - type: checkboxes
+    id: acknowledge
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand this is not the correct channel for a real vulnerability, and I will use private reporting instead.
+          required: true

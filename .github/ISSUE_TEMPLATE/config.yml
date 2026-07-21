@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a Vulnerability (Private)
+    url: https://github.com/scottlyndonwork-dev/ebalangay-platform/security/advisories/new
+    about: Suspected vulnerabilities are reported privately per docs/09-SECURITY.md § Incident Response — never as a public issue.
+  - name: 📖 Project Documentation
+    url: https://github.com/scottlyndonwork-dev/ebalangay-platform/tree/main/docs
+    about: Read 00-VISION.md through 16-IMPLEMENTATION-PLAYBOOK.md before filing an issue that may already be answered there.

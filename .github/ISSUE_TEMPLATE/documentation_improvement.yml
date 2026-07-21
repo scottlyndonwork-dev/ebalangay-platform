@@ -1,0 +1,64 @@
+name: Documentation Improvement
+description: A gap, error, or staleness in the 00–16 documentation set.
+title: "[Docs]: "
+labels: ["documentation", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Per [08-CONTRIBUTING.md § Documentation Standards](../../docs/08-CONTRIBUTING.md#documentation-standards): a broken or missing cross-reference is treated as a review-blocking defect, and a redefinition of an existing term/rule is called out explicitly rather than silently overwritten.
+  - type: dropdown
+    id: document
+    attributes:
+      label: Which document?
+      options:
+        - 00-VISION.md
+        - 01-PRODUCT.md
+        - 02-ARCHITECTURE.md
+        - 03-DATABASE.md
+        - 04-API.md
+        - 05-CLAUDE.md
+        - 06-ROADMAP.md
+        - 07-DECISIONS.md
+        - 08-CONTRIBUTING.md
+        - 09-SECURITY.md
+        - 10-DEPLOYMENT.md
+        - 11-TESTING.md
+        - 12-DESIGN-SYSTEM.md
+        - 13-BUSINESS-RULES.md
+        - 14-CODING-STANDARDS.md
+        - 15-GLOSSARY.md
+        - 16-IMPLEMENTATION-PLAYBOOK.md
+        - Other / multiple (specify below)
+    validations:
+      required: true
+  - type: textarea
+    id: section
+    attributes:
+      label: Section / line reference
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of issue
+      options:
+        - Factual error
+        - Missing cross-reference
+        - Stale content (no longer matches implementation)
+        - Contradiction with another document
+        - Unclear / needs elaboration
+        - Missing section entirely
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What's wrong, and — if you know it — what the correct content should say.
+    validations:
+      required: true
+  - type: input
+    id: conflicts
+    attributes:
+      label: Conflicting document(s), if this is a cross-document contradiction

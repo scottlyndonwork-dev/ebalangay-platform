@@ -1,0 +1,77 @@
+name: Architecture Proposal
+description: Propose a decision expensive to reverse, affecting more than one Bounded Context or platform, or choosing between real viable alternatives.
+title: "[Architecture]: "
+labels: ["architecture", "needs review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Per [07-DECISIONS.md § ADR Philosophy](../../docs/07-DECISIONS.md#adr-philosophy) and [08-CONTRIBUTING.md § Architecture Change Process](../../docs/08-CONTRIBUTING.md#architecture-change-process): this proposal is routed through review before implementation, never merged directly as a "quick improvement" PR. Written up well, it can become the ADR directly if accepted.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What situation makes a decision necessary right now?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed decision
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: WHY
+      description: Why this approach, specifically.
+    validations:
+      required: true
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Trade-offs
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: true
+  - type: textarea
+    id: future
+    attributes:
+      label: Future impact
+      description: What does this make easier or harder later? Does it supersede an existing ADR — if so, which, and what's the migration path per 07-DECISIONS.md § Governance?
+  - type: dropdown
+    id: category
+    attributes:
+      label: ADR category
+      description: Per 07-DECISIONS.md's category list — used to determine the required sign-off tier.
+      options:
+        - Core Architecture
+        - Frontend
+        - Mobile
+        - Backend
+        - Infrastructure
+        - Database
+        - API
+        - Security
+        - Design
+        - Testing
+        - Deployment
+    validations:
+      required: true
